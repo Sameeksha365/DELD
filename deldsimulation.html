@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Lock Simulator - DELD</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    header {
+      background-color: #1e293b;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #334155;
+    }
+
+    header h1 {
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .open-btn {
+      background-color: #3b82f6;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .open-btn:hover {
+      background-color: #2563eb;
+    }
+
+    .simulator-container {
+      flex: 1;
+      width: 100%;
+      position: relative;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Digital Lock Simulator (DELD)</h1>
+    <a
+      class="open-btn"
+      href="https://sites.google.com/mitaoe.ac.in/digital-lock-simulator-deld-vi/full-page-embed"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Open in New Tab
+    </a>
+  </header>
+
+  <main class="simulator-container">
+    <iframe
+      src="https://sites.google.com/mitaoe.ac.in/digital-lock-simulator-deld-vi/full-page-embed"
+      title="Digital Lock Simulator - DELD"
+      allowfullscreen
+    ></iframe>
+  </main>
+</body>
+</html>
